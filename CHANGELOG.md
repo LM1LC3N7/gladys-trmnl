@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-04
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -48,6 +50,7 @@ the notes of the version's GitHub Release.
   within a budget of 240 per minute.
 - `LICENSE` (Apache-2.0) and `THIRD_PARTY_NOTICES.md`, copied into the image.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-trmnl/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-trmnl/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-trmnl/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-trmnl/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-trmnl/releases/tag/v0.1.1
