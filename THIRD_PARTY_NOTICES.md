@@ -50,3 +50,5 @@ SOFTWARE.
 [`@gladysassistant/integration-sdk`](https://github.com/GladysAssistant/integration-sdk-js)
 is installed from npm into the image under its own licence (Apache License
 2.0, shipped in `node_modules/@gladysassistant/integration-sdk/LICENSE`).
+
+TRMNL and its logo are trademarks of TRMNL Holdings LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by TRMNL Holdings LLC.

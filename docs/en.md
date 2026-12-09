@@ -88,3 +88,5 @@ random key, the fingerprint (HMAC) of a refused key (erased at the first
 success; never a fingerprint of a key that works), the end of a pause, the
 time of the last attempt, and the list of displays (id, name, friendly id,
 MAC address). It does not read your profile (name, e-mail).
+
+TRMNL and its logo are trademarks of TRMNL Holdings LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by TRMNL Holdings LLC.

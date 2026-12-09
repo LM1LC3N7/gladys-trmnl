@@ -72,5 +72,6 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)); the logic ported from python-trmnl (MIT)
-is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This project is
-not affiliated with TRMNL.
+is listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+TRMNL and its logo are trademarks of TRMNL Holdings LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by TRMNL Holdings LLC.

@@ -133,3 +133,4 @@ up to date at the end of every milestone.
 - No control byte, no BOM, no mojibake, no hidden bidirectional character
   (tests); the key field says "kept by Gladys in its database, never shown
   again", never that anything is protected otherwise (test).
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = https://trmnl.com/images/brand/logos/logo--black.svg (brand page https://trmnl.com/brand, linked from the site, no usage rule; /terms: no logo rule). Owner read in the terms: TRMNL Holdings LLC.

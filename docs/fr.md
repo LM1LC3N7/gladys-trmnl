@@ -91,3 +91,5 @@ une clé aléatoire, l'empreinte (HMAC) d'une clé refusée (effacée au premier
 succès ; jamais d'empreinte d'une clé qui marche), la fin d'une pause, l'heure
 du dernier essai, et la liste des écrans (numéro, nom, identifiant, adresse
 MAC). Elle ne lit pas votre profil (nom, e-mail).
+
+TRMNL et son logo sont des marques de TRMNL Holdings LLC. Cette intégration est non officielle, sans lien avec TRMNL Holdings LLC ni approuvée par TRMNL Holdings LLC.
