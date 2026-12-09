@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of TRMNL (with its trademark notice)
@@ -54,7 +56,8 @@ the notes of the version's GitHub Release.
   within a budget of 240 per minute.
 - `LICENSE` (Apache-2.0) and `THIRD_PARTY_NOTICES.md`, copied into the image.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-trmnl/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-trmnl/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-trmnl/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-trmnl/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-trmnl/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-trmnl/releases/tag/v0.1.1
